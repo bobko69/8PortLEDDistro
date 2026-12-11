@@ -60,7 +60,7 @@ If it still flickers, two fixes that have worked for us:
 
 <img src="./img/ferrite_ring.png" width="400">
 
-Since Version 3 changed to 33 Ω resistors on the data outputs, we haven't needed F-amps in our own display.
+Since Version 3 changed to 33 Ω resistors on the data outputs, most runs in our own display don't need a data booster. Our LED matrices, which draw a lot of current, still need one on a 30 ft run.
 
 ## The colors are wrong
 Strips don't all send colors in the same order. In **Config** → **LED Preferences**, change the **Color Order** for that port until red shows as red. Each port has its own setting. Also check that the **LED type** matches your pixels (for example RGB vs RGBW). Govee lights often need a different LED type; see [Can I use Govee lights?](./FAQ.md#can-i-use-govee-lights)
