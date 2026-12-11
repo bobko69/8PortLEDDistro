@@ -86,7 +86,7 @@ I try to avoid power injection. When a string gets too long, I split it and use 
 This [power injection video](https://youtu.be/cD4_sTPjlPw?si=P7iIm6Ki0dh9d2vj) explains 3 ways to do it.
 
 ## How long can the data cable to the first pixel be?
-Several runs in our own display have 30 ft of cable from the port to the first pixel, and they work without a data booster. The data outputs are 5 V, from 74AHCT245 level shifters, with a 33 Ω resistor on each output (since Version 3). Before we changed to 33 Ω resistors, we needed F-amps on some runs. Now we don't use them at all.
+Several runs in our own display have 30 ft of cable from the port to the first pixel, and they work without a data booster. Our LED matrices, which draw a lot of current, need a data booster on a 30 ft run. The data outputs are 5 V, from 74AHCT245 level shifters, with a 33 Ω resistor on each output (since Version 3).
 
 Tips for long runs:
 - Run the ground wire alongside the data wire. A twisted pair for data and ground is even better.
